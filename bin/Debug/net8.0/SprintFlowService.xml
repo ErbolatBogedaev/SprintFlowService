@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>SprintFlowService</name>
+    </assembly>
+    <members>
+        <member name="M:SprintFlowService.Api.Controllers.TasksController.GetAllTasks">
+            <summary>
+            Returns all tasks stored in memory.
+            </summary>
+        </member>
+        <member name="M:SprintFlowService.Api.Controllers.TasksController.GetSummary">
+            <summary>
+            Returns filtered task analytics using LINQ.
+            </summary>
+        </member>
+        <member name="M:SprintFlowService.Api.Controllers.TasksController.CreateBug(SprintFlowService.Contracts.Requests.CreateBugTicketRequest)">
+            <summary>
+            Creates a new bug report task.
+            </summary>
+        </member>
+        <member name="M:SprintFlowService.Api.Controllers.TasksController.CreateFeature(SprintFlowService.Contracts.Requests.CreateFeatureTicketRequest)">
+            <summary>
+            Creates a new feature request task.
+            </summary>
+        </member>
+        <member name="M:SprintFlowService.Api.Controllers.TasksController.CompleteTask(System.Guid)">
+            <summary>
+            Marks a task as completed and triggers the completion event.
+            </summary>
+        </member>
+    </members>
+</doc>

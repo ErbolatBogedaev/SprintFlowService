@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\erbol\\OneDrive\\Изображения\\Рабочий стол\\SprintFlowService\\wwwroot\\swagger\\custom.css",
+      "PackagePath": "staticwebassets\\swagger\\custom.css"
+    },
+    {
+      "Id": "C:\\Users\\erbol\\OneDrive\\Изображения\\Рабочий стол\\SprintFlowService\\wwwroot\\swagger\\custom.js",
+      "PackagePath": "staticwebassets\\swagger\\custom.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.SprintFlowService.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.SprintFlowService.props",
+      "PackagePath": "build\\SprintFlowService.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.SprintFlowService.props",
+      "PackagePath": "buildMultiTargeting\\SprintFlowService.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.SprintFlowService.props",
+      "PackagePath": "buildTransitive\\SprintFlowService.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

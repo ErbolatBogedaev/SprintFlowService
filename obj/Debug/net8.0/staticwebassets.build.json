@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "Hash": "9X4+g6tzkJUq+PhYfTRc2dimOv2xYWcXcfSATc2fI8g=",
+  "Source": "SprintFlowService",
+  "BasePath": "_content/SprintFlowService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "SprintFlowService\\wwwroot",
+      "Source": "SprintFlowService",
+      "ContentRoot": "C:\\Users\\erbol\\OneDrive\\Изображения\\Рабочий стол\\SprintFlowService\\wwwroot\\",
+      "BasePath": "_content/SprintFlowService",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\erbol\\OneDrive\\Изображения\\Рабочий стол\\SprintFlowService\\wwwroot\\swagger\\custom.css",
+      "SourceId": "SprintFlowService",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\erbol\\OneDrive\\Изображения\\Рабочий стол\\SprintFlowService\\wwwroot\\",
+      "BasePath": "_content/SprintFlowService",
+      "RelativePath": "swagger/custom.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\swagger\\custom.css"
+    },
+    {
+      "Identity": "C:\\Users\\erbol\\OneDrive\\Изображения\\Рабочий стол\\SprintFlowService\\wwwroot\\swagger\\custom.js",
+      "SourceId": "SprintFlowService",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\erbol\\OneDrive\\Изображения\\Рабочий стол\\SprintFlowService\\wwwroot\\",
+      "BasePath": "_content/SprintFlowService",
+      "RelativePath": "swagger/custom.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\swagger\\custom.js"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+For a future NotificationService, an asynchronous integration pattern is a better choice.
+
+Reason:
+When a task is completed, the Task Service should finish its own business operation immediately and should not зависеть on whether the email service is currently available. If we used synchronous HTTP/REST calls, a slow or unavailable notification component could delay or fail task completion.
+
+Recommended approach:
+- Publish a "TaskCompleted" event.
+- Deliver it through a message broker such as RabbitMQ.
+- NotificationService subscribes to the event and sends an email independently.
+
+Benefits:
+- loose coupling between services
+- better fault tolerance
+- retry capability
+- easier scaling of consumers
+
+HTTP/REST can still be used for direct queries between services, but for completion notifications RabbitMQ or another broker-based asynchronous approach is more suitable.
